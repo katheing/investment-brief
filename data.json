@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-15 04:03 PT",
+  "updated_at": "2026-12-15 23:50 PT",
   "market_pulse": "",
   "market_sentiment": "震荡",
-  "usdcad": 1.4429,
+  "usdcad": 1.4445,
   "tickers": {
     "HUT": {
-      "price": 53.91,
-      "ch1d": -3.59,
-      "ch5d": -4.75,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "IREN": {
-      "price": 11.54,
-      "ch1d": -4.31,
-      "ch5d": -13.04,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "CIFR": {
-      "price": 6.41,
-      "ch1d": -3.17,
-      "ch5d": -5.74,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "WULF": {
-      "price": 8.71,
-      "ch1d": -5.74,
-      "ch5d": -17.83,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "CRWV": {
-      "price": 39.55,
-      "ch1d": -2.94,
-      "ch5d": -12.56,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "NBIS": {
-      "price": 84.4,
-      "ch1d": 0.13,
-      "ch5d": -9.93,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "SPY": {
-      "price": 697.43,
-      "ch1d": -1.11,
-      "ch5d": -3.29,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "QQQ": {
-      "price": 631.8,
-      "ch1d": -1.37,
-      "ch5d": -1.92,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     },
     "VIX": {
-      "price": 24.18,
-      "ch1d": -1.75,
-      "ch5d": 10.77,
+      "price": 24.61,
+      "ch1d": 5.85,
+      "ch5d": 5.8,
       "note": ""
     },
     "BTC": {
-      "price": 45457.3086,
-      "ch1d": -0.52,
-      "ch5d": -3.03,
+      "price": 44311.5703,
+      "ch1d": -3.03,
+      "ch5d": -5.47,
       "note": ""
     },
     "ETH": {
-      "price": 1387.77,
-      "ch1d": 0.31,
-      "ch5d": -4.16,
+      "price": 1389.2,
+      "ch1d": 0.42,
+      "ch5d": -4.06,
       "note": ""
     },
     "HUT.TO": {
-      "price": 77.81,
-      "ch1d": -3.31,
-      "ch5d": -3.59,
+      "price": NaN,
+      "ch1d": NaN,
+      "ch5d": NaN,
       "note": ""
     }
   },
