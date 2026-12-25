@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24 12:42 PT",
+  "updated_at": "2026-12-25 12:29 PT",
   "market_pulse": "",
   "market_sentiment": "震荡",
-  "usdcad": 1.4344,
+  "usdcad": 1.4341,
   "tickers": {
     "HUT": {
       "price": 58.9,
@@ -59,15 +59,15 @@
       "note": ""
     },
     "BTC": {
-      "price": 48324.4102,
-      "ch1d": 2.82,
-      "ch5d": 2.72,
+      "price": 49376.1016,
+      "ch1d": 0.38,
+      "ch5d": 6.4,
       "note": ""
     },
     "ETH": {
-      "price": 1533.59,
-      "ch1d": 0.62,
-      "ch5d": -1.9,
+      "price": 1574.66,
+      "ch1d": 0.94,
+      "ch5d": 2.24,
       "note": ""
     },
     "HUT.TO": {
